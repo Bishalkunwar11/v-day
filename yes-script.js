@@ -1,3 +1,6 @@
+// 🎉 Celebration Page Script
+// This runs when they finally say YES!
+
 let musicPlaying = false
 
 window.addEventListener('load', () => {

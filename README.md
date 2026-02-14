@@ -2,52 +2,54 @@
 
 A fun, interactive Valentine's Day page where the "Yes" button grows bigger every time they click "No" — with falling hearts, cute GIFs, music, and playful toast messages. Built with pure HTML, CSS, and JavaScript.
 
-**Live demo:** [sahilgogna.github.io/v-day](https://sahilgogna.github.io/v-day)
+**Live demo:** [bishalkunwar11.github.io/v-day-](https://bishalkunwar11.github.io/v-day-)
 
 
 ---
 
-## Want to Use This to Impress Your GF/Wife?
+## 💕 An Interactive Valentine's Day Experience
 
-You've got three options — pick whatever works for you.
+A fun, playful way to ask your special someone the most important question. Made with ❤️
 
 ---
 
-### Option 1: Just Send the Link
+## How to Use
 
-No setup needed. Just send this link:
+### Option 1: Send the Live Link
+
+No setup needed. Just share the link:
 
 ```
-https://sahilgogna.github.io/v-day
+https://bishalkunwar11.github.io/v-day-
 ```
 
-That's it. Done. You're welcome.
+Perfect for sending via text, social media, or email.
 
 ---
 
-### Option 2: Fork It and Make It Yours
+### Option 2: Customize It for Yourself
 
-Want your own version you can customize? Follow these steps:
+Want to make it your own? Follow these steps:
 
-#### 1. Fork the Repo
-- Go to [github.com/SahilGogna/v-day](https://github.com/SahilGogna/v-day)
-- Click the **Fork** button in the top-right corner
-- This creates a copy of the repo under your GitHub account
+#### 1. Clone This Repo
+```bash
+git clone https://github.com/Bishalkunwar11/v-day-.git
+cd v-day-
+```
 
-#### 2. Enable GitHub Pages
-- In your forked repo, go to **Settings** (the gear icon tab)
-- In the left sidebar, click **Pages**
-- Under **Source**, select **"Deploy from a branch"**
-- Under **Branch**, select **`main`** and **`/ (root)`**
-- Click **Save**
+#### 2. Edit & Customize
+- Modify the heading in `index.html`
+- Change the GIFs, colors, or messages in `script.js` and `style.css`
+- Update the yes page in `yes.html`
 
-#### 3. Wait ~2 Minutes
-- GitHub will build and deploy your site
-- Your site will be live at:
-  ```
-  https://yourusername.github.io/v-day
-  ```
-  (Replace `yourusername` with your actual GitHub username)
+#### 3. Enable GitHub Pages
+- Push changes to your repo
+- Go to **Settings** → **Pages**
+- Select **"Deploy from a branch"** → **main** → **save**
+- Your site will be live at: `https://yourusername.github.io/v-day-`
+
+#### 4. Share Your Custom Link
+Send your personalized version to that special someone! 💕
 
 #### 4. Personalize It
 - Edit `index.html` to change the question, title, or GIF
@@ -102,6 +104,36 @@ v-day/
 
 ---
 
-## License
+## Features
+
+✨ **What's Included:**
+- 💕 Animated falling hearts background
+- 🎬 Different GIF stages as they click "No" (guilt-tripping animations!)
+- 📈 "Yes" button grows bigger with each "No" click
+- 🎵 Background music with toggle control
+- 🏃 Runaway "No" button (after 5 clicks, it escapes your cursor!)
+- 💬 Playful, teasing toast messages
+- 🎉 Confetti explosion on the celebration page
+- 📱 Mobile-friendly & responsive design
+- ⚡ Pure vanilla HTML, CSS, and JavaScript (no frameworks needed)
+
+---
+
+## Customization Ideas
+
+**Want to make it more personal?**
+- Change the message in `index.html` (line 15)
+- Swap the GIFs: find cute ones on [Tenor](https://tenor.com) and update URLs in `script.js` (lines 1-8)
+- Change the background color in `style.css` (line 9: `background-color`)
+- Edit the teasing messages in `script.js` (lines 16-21)
+- Replace the music file with your favorite song (keep it named the same or update the path in `index.html`)
+
+---
+
+## Made with ❤️
+
+Go ask them! You got this. 💕
+
+Good luck! 🍀
 
 Do whatever you want with it. Make someone smile.
